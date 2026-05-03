@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "940208714179",
+    "project_id": "afterglow-3a230",
+    "storage_bucket": "afterglow-3a230.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:940208714179:android:e98ba213a6dbe2fa338d76",
+        "android_client_info": {
+          "package_name": "com.malaiah_labs.afterglow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAr-yjoH9dj3OShsCJAN9yLUQmX8nQ6ltk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
